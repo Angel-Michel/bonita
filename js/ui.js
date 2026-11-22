@@ -66,9 +66,27 @@ function showSprite() {
     requestAnimationFrame(() => requestAnimationFrame(() => uiSprite.classList.add('show-sprite')));
 }
 
-// Función para escribir el texto (fade-in progresivo)
+let typeWriterCallback = null;
+
+// Salta la animación de tipeo al tocar la caja de diálogo
+function skipTypeWriter() {
+    if (isTyping) {
+        clearInterval(typeTimer);
+        uiText.style.opacity = 1;
+        isTyping = false;
+        if (typeWriterCallback) {
+            const cb = typeWriterCallback;
+            typeWriterCallback = null;
+            cb();
+        }
+    }
+}
+
+// Función para escribir el texto (fade-in progresivo con soporte táctil para acelerar)
 function typeWriter(htmlText, callback) {
+    if (typeTimer) clearInterval(typeTimer);
     isTyping = true;
+    typeWriterCallback = callback;
     uiText.innerHTML = htmlText;
     uiText.style.opacity = 0;
     
@@ -77,12 +95,21 @@ function typeWriter(htmlText, callback) {
         if (op >= 1) {
             clearInterval(typeTimer);
             isTyping = false;
+            typeWriterCallback = null;
             if (callback) callback();
         }
         uiText.style.opacity = op;
         op += 0.05;
     }, 30);
 }
+
+// Al tocar la caja de diálogo, saltar animación si está escribiendo
+uiDialogueBox.addEventListener('click', (e) => {
+    // Si el clic no fue directamente en un botón de opción
+    if (!e.target.closest('.choice-btn')) {
+        skipTypeWriter();
+    }
+});
 
 // Resuelve el nombre del hablante: los placeholders de la protagonista usan playerName
 function resolvePlayerName(name) {

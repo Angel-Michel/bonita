@@ -1,0 +1,1001 @@
+/* ==========================================================================
+   Mobile & Tablet Responsive Overrides
+   Sistema Nexus — Compatibilidad con teléfonos y tablets
+   ========================================================================== */
+
+/* ============================================================
+   PANTALLAS ≤ 768px (Tablets en vertical y teléfonos grandes)
+   ============================================================ */
+@media screen and (max-width: 768px) {
+
+    /* --- BASE & TOUCH TAPS --- */
+    body, html {
+        overflow-x: hidden;
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+    }
+
+    button, .choice-btn, .battle-btn, .nav-room-btn, .pickup-item, .option-btn, .char-card, .holo-terminal-trigger {
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+        cursor: pointer;
+    }
+
+    .system-text {
+        font-size: 1.2rem;
+    }
+
+    /* --- TITLE SCREEN --- */
+    #game-title {
+        font-size: clamp(2rem, 9vw, 4rem);
+        letter-spacing: 4px;
+        text-align: center;
+        word-break: break-word;
+    }
+
+    #title-subtitle {
+        font-size: clamp(0.8rem, 2.8vw, 1.1rem);
+        letter-spacing: 1px;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    #title-actions {
+        max-width: 90%;
+    }
+
+    #start-btn, #continue-btn {
+        font-size: clamp(1rem, 3.2vw, 1.4rem);
+        padding: 14px 20px;
+        letter-spacing: 1px;
+    }
+
+    /* --- CHARACTER SELECT MODAL --- */
+    #char-modal {
+        padding: 16px 12px;
+        gap: 3vh;
+        overflow-y: auto;
+    }
+
+    #char-modal-title {
+        font-size: clamp(1.3rem, 5vw, 2.2rem);
+        letter-spacing: 3px;
+        margin-top: 50px;
+    }
+
+    #back-btn {
+        top: 12px;
+        left: 12px;
+        font-size: 1.1rem;
+        padding: 8px 14px;
+    }
+
+    #char-grid {
+        grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+        gap: 14px;
+        max-width: 100%;
+    }
+
+    .char-card {
+        padding: 8px;
+    }
+
+    .char-card .char-name {
+        font-size: 1rem;
+        letter-spacing: 1px;
+    }
+
+    .char-lock {
+        font-size: 1.2rem;
+        top: 6px;
+        right: 8px;
+    }
+
+    .unlocked-badge {
+        font-size: 0.7rem;
+        padding: 2px 5px;
+        top: 5px;
+        left: 5px;
+    }
+
+    #create-btn {
+        font-size: clamp(1rem, 3vw, 1.3rem);
+        padding: 12px 20px;
+        width: 95%;
+    }
+
+    /* --- CHARACTER DETAIL MODAL --- */
+    #char-detail-modal {
+        padding: 12px;
+    }
+
+    .char-detail-paper {
+        padding: 20px 16px;
+        max-width: 100%;
+    }
+
+    #detail-char-name {
+        font-size: clamp(1.5rem, 5vw, 2.2rem);
+    }
+
+    .detail-img-container {
+        width: 100px;
+        height: 100px;
+    }
+
+    .detail-desc {
+        font-size: 0.85rem;
+        padding: 10px 14px;
+    }
+
+    .detail-btn {
+        font-size: 1.1rem;
+        padding: 10px 18px;
+    }
+
+    .detail-actions {
+        gap: 10px;
+    }
+
+    /* --- AVATAR CREATOR --- */
+    #creator-modal {
+        padding: 14px 10px;
+        gap: 2.5vh;
+        justify-content: flex-start;
+        padding-top: 3vh;
+    }
+
+    #creator-title {
+        font-size: clamp(1.4rem, 5vw, 2.5rem);
+        letter-spacing: 4px;
+    }
+
+    #creator-layout {
+        gap: 20px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #creator-preview {
+        flex: none;
+        width: 100%;
+        max-width: 200px;
+    }
+
+    #preview-frame {
+        max-width: 180px;
+    }
+
+    #creator-options-col {
+        flex: none;
+        width: 100%;
+        min-width: 0;
+        gap: 2.5vh;
+    }
+
+    .creator-section h3 {
+        font-size: clamp(1rem, 3vw, 1.3rem);
+        margin-bottom: 10px;
+    }
+
+    #playerNameInput {
+        font-size: 1.1rem;
+        max-width: 280px;
+        padding: 10px 14px;
+    }
+
+    .option-btn {
+        font-size: 1rem;
+        padding: 10px 16px;
+    }
+
+    .option-stats {
+        font-size: 0.9rem;
+    }
+
+    #creator-actions {
+        gap: 12px;
+    }
+
+    #creator-back-btn {
+        font-size: clamp(1rem, 2.8vw, 1.2rem);
+        padding: 10px 22px;
+    }
+
+    #link-btn {
+        font-size: clamp(1rem, 3vw, 1.3rem);
+        padding: 12px 30px;
+    }
+
+    /* --- VISUAL NOVEL --- */
+    #vn-container {
+        padding-bottom: 2vh;
+    }
+
+    #character-sprite {
+        height: 45vh;
+        max-width: 45vw;
+        right: 2%;
+    }
+
+    #dialogue-box {
+        width: 94%;
+        bottom: 2vh;
+        padding: 22px 16px 16px 16px;
+    }
+
+    #name-tag {
+        font-size: 0.9rem;
+        padding: 4px 12px;
+        top: -14px;
+        left: 12px;
+    }
+
+    #dialogue-text {
+        font-size: 0.95rem;
+        line-height: 1.5;
+        min-height: 65px;
+    }
+
+    #choices-container {
+        margin-top: 12px;
+        gap: 8px;
+        align-items: stretch;
+    }
+
+    .choice-btn {
+        font-size: 0.88rem;
+        padding: 10px 14px;
+        text-align: center;
+    }
+
+    /* --- EXPLORATION --- */
+    #artifacts-hud {
+        top: 10px;
+        padding: 8px 12px;
+        gap: 8px;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 94%;
+        max-width: 500px;
+        box-sizing: border-box;
+    }
+
+    .hud-title {
+        font-size: 0.9rem;
+        letter-spacing: 1px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .hud-items-row {
+        gap: 6px;
+    }
+
+    .hud-item-slot {
+        font-size: 0.8rem;
+        padding: 3px 6px;
+    }
+
+    .hud-item-slot span {
+        display: none;
+    }
+
+    .hud-item-slot img {
+        width: 18px;
+        height: 18px;
+    }
+
+    .pickup-item {
+        width: 60px;
+        height: 60px;
+    }
+
+    #secret-chest {
+        width: 80px;
+    }
+
+    .nav-room-btn {
+        font-size: clamp(0.8rem, 2.4vw, 1rem);
+        padding: 10px 14px;
+        letter-spacing: 1px;
+    }
+
+    #nav-to-lab { left: 3%; bottom: 38%; }
+    #nav-to-gravity { right: 3%; bottom: 38%; }
+    #nav-arrow-back { right: 3%; top: 12%; }
+    #nav-gravity-back { left: 3%; top: 12%; }
+
+    #nav-to-portal {
+        bottom: 8%;
+        font-size: clamp(0.85rem, 2.5vw, 1.1rem);
+        padding: 10px 16px;
+        white-space: normal;
+        text-align: center;
+        max-width: 85%;
+    }
+
+    .npc-companion {
+        width: 100px;
+        right: 10%;
+        bottom: 8%;
+    }
+
+    .holo-terminal-trigger {
+        bottom: 52%;
+        left: 50%;
+    }
+
+    .holo-beacon-icon {
+        width: 44px;
+        height: 44px;
+        font-size: 1.4rem;
+    }
+
+    .holo-beacon-ring {
+        width: 52px;
+        height: 52px;
+    }
+
+    .holo-beacon-label {
+        font-size: 0.68rem;
+        padding: 3px 8px;
+    }
+
+    /* --- BATTLE --- */
+    #battle-stage {
+        padding: 12px 10px;
+    }
+
+    .battle-boss-hud {
+        padding: 10px 14px;
+        gap: 12px;
+    }
+
+    .boss-avatar-frame {
+        width: 52px;
+        height: 52px;
+    }
+
+    .boss-name {
+        font-size: 1rem;
+        letter-spacing: 1px;
+    }
+
+    .boss-title {
+        font-size: 0.85rem;
+    }
+
+    .stat-bar-container {
+        height: 14px;
+    }
+
+    .stat-bar-text {
+        font-size: 0.75rem;
+    }
+
+    .battle-boss-sprite {
+        height: 30vh;
+        max-height: 250px;
+    }
+
+    #battle-log {
+        font-size: 0.88rem;
+        padding: 10px 14px;
+        min-height: 50px;
+        line-height: 1.4;
+    }
+
+    .battle-controls-row {
+        gap: 10px;
+        flex-direction: column;
+    }
+
+    .battle-player-hud {
+        flex: none;
+        width: 100%;
+    }
+
+    .player-name-tag {
+        font-size: 1.05rem;
+    }
+
+    .battle-actions-grid {
+        flex: none;
+        width: 100%;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .battle-btn {
+        font-size: 0.95rem;
+        padding: 10px 10px;
+        letter-spacing: 0.5px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    /* --- PAUSE MENU --- */
+    #pause-btn {
+        top: 12px;
+        right: 12px;
+        width: 44px;
+        height: 44px;
+        font-size: 1.3rem;
+    }
+
+    .pause-panel {
+        max-width: 280px;
+        padding: 28px 18px;
+        gap: 14px;
+    }
+
+    .pause-title {
+        font-size: clamp(1.3rem, 4.5vw, 1.8rem);
+    }
+
+    .pause-status {
+        font-size: 0.95rem;
+    }
+
+    .pause-option {
+        font-size: 1.05rem;
+        padding: 12px 14px;
+    }
+
+    /* --- MODALS (Supply Box / Lock Overlay) --- */
+    .letter-paper {
+        padding: 24px 18px 22px;
+        max-width: 100%;
+    }
+
+    .letter-header {
+        font-size: clamp(1rem, 3.5vw, 1.3rem);
+    }
+
+    .letter-inventory {
+        gap: 14px;
+    }
+
+    .letter-item {
+        width: 90px;
+        font-size: 0.88rem;
+    }
+
+    .letter-item img {
+        max-width: 50px;
+        max-height: 50px;
+    }
+
+    .letter-message {
+        font-size: clamp(0.88rem, 2.5vw, 1.05rem);
+    }
+
+    #close-letter-btn {
+        font-size: 1.05rem;
+        padding: 10px 22px;
+    }
+
+    #lock-overlay-text {
+        font-size: clamp(1rem, 3.5vw, 1.6rem);
+        padding: 0 16px;
+    }
+
+    /* --- TERMINAL MULTIVERSAL --- */
+    .terminal-window {
+        width: 98%;
+        height: 94vh;
+        max-height: none;
+        border-radius: 10px;
+    }
+
+    .terminal-titlebar {
+        padding: 10px 14px;
+    }
+
+    .terminal-title {
+        font-size: 0.75rem;
+        gap: 6px;
+    }
+
+    .terminal-tabs {
+        padding: 8px 10px 0 10px;
+        gap: 4px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        flex-wrap: nowrap;
+    }
+
+    .terminal-tab {
+        font-size: 0.75rem;
+        padding: 8px 10px;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    .terminal-body {
+        padding: 14px 12px;
+    }
+
+    /* Misiones */
+    .mission-title {
+        font-size: 1rem;
+    }
+
+    .mission-desc {
+        font-size: 0.82rem;
+    }
+
+    .mission-details-row {
+        flex-direction: column;
+        gap: 6px;
+        font-size: 0.78rem;
+    }
+
+    .mission-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    /* Códice */
+    .codex-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .codex-avatar-frame {
+        width: 50px;
+        height: 50px;
+    }
+
+    .codex-name {
+        font-size: 0.95rem;
+    }
+
+    .codex-desc {
+        font-size: 0.8rem;
+    }
+
+    /* Logros */
+    .achievements-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .achievements-summary-bar {
+        flex-direction: column;
+        gap: 8px;
+        padding: 10px 14px;
+    }
+
+    .achievement-icon-box {
+        width: 42px;
+        height: 42px;
+        font-size: 1.4rem;
+    }
+
+    .achievement-name {
+        font-size: 0.88rem;
+    }
+
+    .achievement-desc {
+        font-size: 0.75rem;
+    }
+
+    .terminal-footer {
+        padding: 8px 12px;
+        font-size: 0.7rem;
+        flex-direction: column;
+        gap: 4px;
+        text-align: center;
+    }
+
+    /* Toast de logro */
+    .achievement-toast {
+        top: 12px;
+        right: 12px;
+        left: 12px;
+        padding: 10px 14px;
+    }
+
+    .achievement-toast-icon {
+        font-size: 1.6rem;
+    }
+
+    .achievement-toast-label {
+        font-size: 0.65rem;
+    }
+
+    .achievement-toast-title {
+        font-size: 0.88rem;
+    }
+}
+
+
+/* ============================================================
+   PANTALLAS ≤ 480px (Teléfonos pequeños / iPhone SE)
+   ============================================================ */
+@media screen and (max-width: 480px) {
+
+    #game-title {
+        font-size: clamp(1.6rem, 8vw, 2.8rem);
+        letter-spacing: 2px;
+    }
+
+    #title-subtitle {
+        font-size: clamp(0.7rem, 2.5vw, 0.9rem);
+    }
+
+    #start-btn, #continue-btn {
+        font-size: clamp(0.88rem, 3vw, 1.1rem);
+        padding: 12px 14px;
+    }
+
+    #char-modal-title {
+        font-size: clamp(1.1rem, 4.5vw, 1.6rem);
+        margin-top: 45px;
+    }
+
+    #char-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .char-card .char-name {
+        font-size: 0.85rem;
+    }
+
+    #creator-title {
+        font-size: clamp(1.1rem, 4.5vw, 1.6rem);
+        letter-spacing: 2px;
+    }
+
+    #preview-frame {
+        max-width: 140px;
+    }
+
+    .creator-options {
+        gap: 8px;
+    }
+
+    .option-btn {
+        font-size: 0.88rem;
+        padding: 8px 12px;
+    }
+
+    #character-sprite {
+        height: 35vh;
+        max-width: 40vw;
+    }
+
+    #dialogue-box {
+        width: 96%;
+        bottom: 1.5vh;
+        padding: 18px 12px 12px 12px;
+    }
+
+    #name-tag {
+        font-size: 0.78rem;
+        padding: 3px 10px;
+        top: -12px;
+    }
+
+    #dialogue-text {
+        font-size: 0.85rem;
+        min-height: 55px;
+    }
+
+    .choice-btn {
+        font-size: 0.82rem;
+        padding: 8px 10px;
+    }
+
+    /* Exploration */
+    #artifacts-hud {
+        top: 8px;
+        padding: 6px 8px;
+    }
+
+    .hud-title {
+        font-size: 0.75rem;
+    }
+
+    .hud-item-slot img {
+        width: 16px;
+        height: 16px;
+    }
+
+    .pickup-item {
+        width: 48px;
+        height: 48px;
+    }
+
+    #secret-chest {
+        width: 60px;
+    }
+
+    .nav-room-btn {
+        font-size: clamp(0.7rem, 2.2vw, 0.88rem);
+        padding: 8px 10px;
+    }
+
+    #nav-to-portal {
+        font-size: clamp(0.75rem, 2.2vw, 0.95rem);
+        padding: 8px 12px;
+    }
+
+    .npc-companion {
+        width: 75px;
+    }
+
+    .holo-beacon-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 1.2rem;
+    }
+
+    .holo-beacon-ring {
+        width: 44px;
+        height: 44px;
+    }
+
+    .holo-beacon-label {
+        font-size: 0.6rem;
+    }
+
+    /* Battle */
+    .battle-boss-hud {
+        padding: 8px 10px;
+        gap: 8px;
+    }
+
+    .boss-avatar-frame {
+        width: 40px;
+        height: 40px;
+    }
+
+    .boss-name {
+        font-size: 0.85rem;
+    }
+
+    .boss-title {
+        font-size: 0.72rem;
+    }
+
+    .stat-bar-container {
+        height: 12px;
+    }
+
+    .stat-bar-text {
+        font-size: 0.65rem;
+    }
+
+    .battle-boss-sprite {
+        height: 22vh;
+        max-height: 180px;
+    }
+
+    #battle-log {
+        font-size: 0.8rem;
+        padding: 8px 10px;
+        min-height: 40px;
+    }
+
+    .battle-actions-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+    }
+
+    .battle-btn {
+        font-size: 0.8rem;
+        padding: 8px 6px;
+        gap: 4px;
+    }
+
+    .player-name-tag {
+        font-size: 0.92rem;
+    }
+
+    /* Pause */
+    .pause-panel {
+        max-width: 250px;
+        padding: 22px 14px;
+    }
+
+    .pause-option {
+        font-size: 0.95rem;
+        padding: 10px 12px;
+    }
+
+    /* Terminal */
+    .terminal-title {
+        font-size: 0.65rem;
+    }
+
+    .terminal-tab {
+        font-size: 0.68rem;
+        padding: 6px 8px;
+    }
+
+    .mission-card {
+        padding: 12px 14px;
+    }
+
+    .mission-title {
+        font-size: 0.92rem;
+    }
+
+    .mission-code {
+        font-size: 0.7rem;
+    }
+
+    .codex-card-top {
+        gap: 10px;
+    }
+
+    .codex-avatar-frame {
+        width: 44px;
+        height: 44px;
+    }
+
+    .codex-role {
+        font-size: 0.7rem;
+    }
+}
+
+
+/* ============================================================
+   PANTALLAS ≤ 360px (Teléfonos muy pequeños)
+   ============================================================ */
+@media screen and (max-width: 360px) {
+
+    #game-title {
+        font-size: clamp(1.4rem, 7vw, 2.2rem);
+    }
+
+    #char-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+    #dialogue-box {
+        padding: 16px 10px 10px 10px;
+    }
+
+    #dialogue-text {
+        font-size: 0.8rem;
+    }
+
+    .choice-btn {
+        font-size: 0.78rem;
+        padding: 7px 8px;
+    }
+
+    .battle-actions-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .battle-btn {
+        font-size: 0.85rem;
+        padding: 10px 8px;
+    }
+}
+
+
+/* ============================================================
+   PANTALLA LANDSCAPE EN MÓVIL (alto < 500px)
+   ============================================================ */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+
+    #game-title {
+        font-size: clamp(1.5rem, 5vh, 2.5rem);
+    }
+
+    #title-screen {
+        gap: 2vh;
+    }
+
+    #start-btn, #continue-btn {
+        padding: 8px 20px;
+        font-size: 1rem;
+    }
+
+    #character-sprite {
+        height: 55vh;
+        right: 1%;
+    }
+
+    #dialogue-box {
+        bottom: 1vh;
+        padding: 14px 12px 10px 12px;
+    }
+
+    #dialogue-text {
+        font-size: 0.85rem;
+        min-height: 40px;
+    }
+
+    .choice-btn {
+        padding: 6px 10px;
+        font-size: 0.82rem;
+    }
+
+    /* Battle landscape */
+    .battle-boss-sprite {
+        height: 35vh;
+    }
+
+    .battle-controls-row {
+        flex-direction: row;
+    }
+
+    .battle-player-hud {
+        flex: 1 1 200px;
+    }
+
+    .battle-actions-grid {
+        flex: 2 1 300px;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Explorer landscape */
+    #artifacts-hud {
+        top: 6px;
+        padding: 4px 10px;
+    }
+
+    .hud-title {
+        font-size: 0.75rem;
+    }
+
+    .nav-room-btn {
+        padding: 6px 10px;
+        font-size: 0.82rem;
+    }
+
+    /* Terminal landscape */
+    .terminal-window {
+        height: 96vh;
+    }
+
+    /* Pause landscape */
+    .pause-panel {
+        max-width: 260px;
+        padding: 18px 14px;
+        gap: 10px;
+    }
+
+    .pause-option {
+        padding: 8px 12px;
+        font-size: 0.95rem;
+    }
+}
+
+
+/* ============================================================
+   SAFE AREAS (iPhone con notch / Android con barra de gestos)
+   ============================================================ */
+@supports (padding-top: env(safe-area-inset-top)) {
+    #pause-btn {
+        top: calc(12px + env(safe-area-inset-top));
+        right: calc(12px + env(safe-area-inset-right));
+    }
+
+    #artifacts-hud {
+        top: calc(10px + env(safe-area-inset-top));
+    }
+
+    #dialogue-box {
+        bottom: calc(2vh + env(safe-area-inset-bottom));
+    }
+
+    #battle-stage {
+        padding-bottom: calc(12px + env(safe-area-inset-bottom));
+        padding-top: calc(12px + env(safe-area-inset-top));
+    }
+
+    #nav-to-portal {
+        bottom: calc(8% + env(safe-area-inset-bottom));
+    }
+}
